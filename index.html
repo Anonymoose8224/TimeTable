@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Question 1 : HTML Table</title>
+    <style>
+        table {
+            border: 3px solid darkred;
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        td, th {
+            border: 2px solid darkred;
+            padding: 10px;
+        }
+
+        thead th {
+            background-color: darksalmon;
+        }
+        tbody th {
+            background-color: darksalmon;
+        }
+        #table-foot-title {
+            background-color: darksalmon;
+            text-align: left;
+        }
+        .table-foot-hours{
+            background-color: lightgoldenrodyellow;
+        }
+        .lunch-and-other{
+            background-color: lightgray;
+        }
+
+        caption {
+            padding: 10px;
+            text-align: left;
+            color: darkred;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>
+            <b>Weekly Class Timetable - Fall Term</b>
+        </caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Time</th>
+                <th colspan="5">Day of the week</th>
+            </tr>
+            <tr>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>8:30 - 10:30</th>
+                <td rowspan="2">Java Programming<br>Room B-214</td>
+                <td>Databases</td>
+                <td rowspan="3" class="lunch-and-other">Lab Day<br>(Open Workshop)</td>
+                <td>Databases</td>
+                <td>Web Design</td>
+            </tr>
+            <tr>
+                <th>10:45 - 12:45</th>
+                <td>Mathematics</td>
+                <td>Mathematics</td>
+                <td>Web Design</td>
+            </tr>
+            <tr>
+                <th>12:45 - 1:45</th>
+                <td colspan="2" class="lunch-and-other">Lunch Break</td>
+                <td class="lunch-and-other">Lunch Break</td>
+                <td class="lunch-and-other">Lunch</td>
+            </tr>
+            <tr>
+                <th>1:45 - 3:45</th>
+                <td>English</td>
+                <td colspan="2">Android Development<br>Room C-101</td>
+                <td>Project Meeting</td>
+                <td>Free Period</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th id="table-foot-title">Total Hours</th>
+                <th class="table-foot-hours">4</th>
+                <th class="table-foot-hours">6</th>
+                <th class="table-foot-hours">4</th>
+                <th class="table-foot-hours">6</th>
+                <th class="table-foot-hours">4</th>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
